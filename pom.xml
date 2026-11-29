@@ -47,7 +47,7 @@
 		<dependency>
 			<groupId>org.webjars.npm</groupId>
 			<artifactId>bootstrap</artifactId>
-			<version>5.3.8</version>
+			<version>5.3.9</version>
 		</dependency>
 
 		<dependency>
@@ -95,7 +95,7 @@
 			<plugin>
 				<groupId>com.diffplug.spotless</groupId>
 				<artifactId>spotless-maven-plugin</artifactId>
-                <version>3.11.0</version>
+                <version>3.12.0</version>
 				<configuration>
 					<java>
 						<googleJavaFormat>
